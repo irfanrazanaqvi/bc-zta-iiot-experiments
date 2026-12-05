@@ -152,7 +152,7 @@ module.exports = function ({ body, back, ABSTRACT, hiText, order, REFS, tok, num
 \ead{rasif@muscatuniversity.edu.om}
 \author[e]{Sayed Qaiser Ali Shah}
 \ead{qaiser.ali@iiu.edu.pk}
-\cortext[cor1]{Corresponding author. Also: irfanrazanaqvi9@gmail.com}
+\cortext[cor1]{Corresponding author.}
 \cortext[cor2]{Corresponding author.}
 
 \address[a]{FAST School of Computing, Department of Computer Science, National University of Computer and Emerging Sciences (FAST-NUCES), 852-B Milaad Street, Block B, Faisal Town, Lahore 54770, Pakistan}
